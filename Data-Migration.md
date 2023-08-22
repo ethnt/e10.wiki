@@ -49,4 +49,4 @@ blockbuster
   hdd2 -> hdd14 (unmirrored)
 ```
 
-- Move appropriate files from `media` to `files` zpools.
+- Move appropriate files from `blockbuster` to `files` zpools.
