@@ -1,3 +1,5 @@
+## Option #1
+
 - Create `omnibus` with initial layout:
 
 ```
@@ -53,3 +55,11 @@ blockbuster
 ```
 
 - Move appropriate files from `blockbuster` to `files` zpools.
+
+## Option #2
+
+- Move hard drives to new system
+- Import old zpool
+- `zfs send`/`recv` from old pool to new pool
+- Destroy old pool, wipe disks
+- Run partial Disko to add old disks to new pool
