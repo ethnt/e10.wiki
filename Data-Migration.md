@@ -60,6 +60,7 @@ blockbuster
 
 - Move hard drives to new system
 - Import old zpool
-- `zfs send`/`recv` from old pool to new pool
+- `zfs send`/`recv` from old pool to temp pool
 - Destroy old pool, wipe disks
+- Make new, final pool
 - Run partial Disko to add old disks to new pool
