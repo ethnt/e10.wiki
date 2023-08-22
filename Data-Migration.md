@@ -8,10 +8,11 @@ files (zpool)
   nvme1 (log, mirrored)
   hdd0 (unmirrored)
   hdd1 (unmirrored)
+  hdd2 (unmirrored)
 blockbuster (zpool)
   nvme2 (log)
   nvme3 (cache)
-  hdd2 -> hdd6 (unmirrored)
+  hdd3 -> hdd6 (unmirrored)
 ```
 
 - Copy files from old TrueNAS to `files` pool.
@@ -26,10 +27,11 @@ files
   nvme1 (log, mirrored)
   hdd0 (unmirrored)
   hdd1 (unmirrored)
+  hdd2 (unmirrored)
 blockbuster
   nvme2 (log)
   nvme3 (cache)
-  hdd2 -> hdd14 (unmirrored)
+  hdd3 -> hdd14 (unmirrored)
 ```
 
 - Move all files from `files` zpool to `blockbuster` zpool.
