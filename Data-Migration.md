@@ -35,6 +35,7 @@ blockbuster
 ```
 
 - Move all files from `files` zpool to `blockbuster` zpool.
+- _Manually_ remove `hdd2` from `files` zpool.
 - Apply _partial_ Disko configuration to _only_ modify HDDs in `files` zpool, resulting in this layout.
 
 ```
