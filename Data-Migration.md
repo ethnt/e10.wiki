@@ -1,3 +1,9 @@
+## Option #0
+
+- Move data
+- Move 4 newer old drives (8TB)
+- Add to pool
+
 ## Option #1
 
 - Create `omnibus` with initial layout:
